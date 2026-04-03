@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Marcellin Akolly — Portfolio Développeur Full Stack</title>
+  <meta name="description" content="Portfolio de Marcellin Akolly — Étudiant développeur full stack, disponible pour stage. Projets web, e-commerce, gestion, APIs, 3D, PHP, Java, JavaScript, Python." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <div class="brand">PORTFOLIO • MARCELLIN AKOLLY</div>
+        <nav class="nav">
+        <a href="#about">À propos</a>
+        <a href="#projects">Projets</a>
+        <a href="#skills">Compétences</a>
+        <a href="#contact">Contact</a>
+      </nav>
+        <button class="lang-toggle" id="langBtn">English</button>
+      </div>
+
+      <div class="hero">
+        <div class="hero-left">
+          <div class="photo">
+            <img src="assets/photo1.jpeg" alt="Photo de Marcellin Akolly">
+          </div>
+
+          <div class="hero-content">
+            <h1 id="name">MARCELLIN AKOLLY</h1>
+           <div class="hero-subtitle">
+                Développeur Full Stack (PHP • JavaScript • Python)
+           </div>
+
+          <p class="hero-tagline">
+                Je conçois des applications web complètes (front-end & back-end), 
+                avec une forte orientation utilisateur et performance.
+          </p>
+
+          <p class="hero-tagline">
+            ✔ +20 projets réalisés • ✔ Applications concrètes • ✔ Disponible immédiatement pour stage
+          </p>
+
+            <div class="stats">
+              <div class="stat">
+                <div class="stat-number">20+</div>
+                <div class="stat-label" id="projectsCount">Projets réalisés</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">10+</div>
+                <div class="stat-label" id="techCount">Technologies</div>
+              </div>
+              <div class="stat">
+                <div class="stat-number">3</div>
+                <div class="stat-label" id="yearsCount">Années d'études</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <h3 id="heroBoxTitle">Je recherche un stage en développement</h3>
+          <p id="heroBoxText">
+            Disponible pour un stage de 3 à 6 mois en développement web / full stack. Motivé, autonome et prêt à contribuer rapidement à des projets réels.
+          </p>
+
+          <div class="hero-actions">
+            <a href="assets/cv.pdf" download class="btn btn-primary" id="downloadCvTop">
+              <i class="fas fa-download"></i>
+              <span id="downloadCvTopText">Télécharger mon CV</span>
+            </a>
+
+            <a href="https://github.com/marcellin599" target="_blank" class="btn btn-outline">
+              <i class="fab fa-github"></i>
+              <span id="githubTopText">Voir GitHub</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="layout">
+
+      <!-- MAIN CONTENT -->
+      <div>
+        <!-- ABOUT -->
+        <section id="about" class="section">
+          <div class="card">
+            <div class="section-title">
+              <div class="pill">
+                <i class="fas fa-user"></i>
+                <span id="aboutTitle">À PROPOS</span>
+              </div>
+            </div>
+           <p class="about-text">
+              Développeur full stack en formation, je crée des applications web complètes 
+              allant de l’interface utilisateur jusqu’à la base de données.
+
+              J’ai réalisé plus de 20 projets concrets (e-commerce, systèmes de gestion, APIs), 
+              ce qui me permet aujourd’hui de comprendre rapidement les besoins et proposer des solutions fonctionnelles.
+
+              Je recherche un stage pour contribuer activement à des projets réels,
+              apprendre vite et apporter de la valeur dès les premières semaines.
+            </p>
+            <div class="card">
+            <h3>Ce que je peux apporter :</h3>
+            <ul>
+              <li>Développement d’applications web complètes (CRUD, APIs, systèmes)</li>
+              <li>Intégration front-end moderne et responsive</li>
+              <li>Connexion base de données et logique métier</li>
+              <li>Résolution de bugs et amélioration de code existant</li>
+              <li>Apprentissage rapide de nouvelles technologies</li>
+            </ul>
+            <p class="hero-tagline">
+            Je suis capable de développer une application web complète de A à Z.
+            </p>
+          </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section id="projects" class="section">
+          <div class="section-title">
+            <div class="pill">
+              <i class="fas fa-code"></i>
+              <span id="projectsTitle">PROJETS SÉLECTIONNÉS</span>
+            </div>
+          </div>
+
+          <div class="projects-grid">
+
+            <!-- 1 -->
+            <article class="project-card">
+              <img src="assets/screens/gotogo.png" alt="Capture GoTogo" class="project-image">
+              <div class="project-body">
+                <span class="project-status status-completed" data-status="completed">Terminé</span>
+                <h3 class="project-title">GoTogo — Plateforme Covoiturage</h3>
+                <p class="project-description">
+                  Plateforme de réservation de trajets avec gestion utilisateurs, recherche de trajets et expérience visuelle interactive.
+                </p>
+                <p class="project-role">
+                  <strong>Mon rôle :</strong> Backend PHP, base de données, logique de réservation, interface utilisateur et intégration interactive.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">Three.js</span>
+                  <span class="tech-tag">MySQL</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/marcellin599/gotogo" target="_blank" class="project-btn primary">
+                    <i class="fab fa-github"></i> GitHub
+                  </a>
+                  <a href="https://drive.google.com/file/d/1H3bXYAkoOReot5FauU61wal83HfW3aUh/view?usp=sharing" target="_blank" class="project-btn secondary">
+                    <i class="fas fa-eye"></i> Démo
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 2 -->
+            <article class="project-card">
+              <img src="assets/screens/shopzone.png" alt="Capture CDP ShopZone" class="project-image">
+              <div class="project-body">
+                <span class="project-status status-completed" data-status="completed">Terminé</span>
+                <h3 class="project-title">CDP ShopZone — E-commerce</h3>
+                <p class="project-description">
+                  Boutique en ligne avec catalogue, panier, gestion des produits et parcours utilisateur complet.
+                </p>
+                <p class="project-role">
+                  <strong>Mon rôle :</strong> Développement full stack, gestion produits, panier, base de données et interface responsive.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">HTML/CSS</span>
+                  <span class="tech-tag">MySQL</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/marcellin599/cdp-shopzone" target="_blank" class="project-btn primary">
+                    <i class="fab fa-github"></i> GitHub
+                  </a>
+                  <a href="https://marcellin599.github.io/cdp-shopzone/" class="project-btn secondary">
+                    <i class="fas fa-eye"></i> Démo
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 3 -->
+            <article class="project-card">
+              <img src="assets/screens/gestion-materiel.png" alt="Capture Gestion Matériel Informatique" class="project-image">
+              <div class="project-body">
+                <span class="project-status status-completed" data-status="completed">Terminé</span>
+                <h3 class="project-title">Gestion Matériel Informatique</h3>
+                <p class="project-description">
+                  Système de gestion de parc informatique avec suivi des équipements, fiches et organisation des ressources.
+                </p>
+                <p class="project-role">
+                  <strong>Mon rôle :</strong> Conception CRUD, structure base de données, tableau de gestion et logique métier.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">Bootstrap</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/marcellin599/GESTION_MATERIELLE_INFORMATIQUE" target="_blank" class="project-btn primary">
+                    <i class="fab fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 4 -->
+            <article class="project-card">
+              <img src="assets/screens/gestion-etudiant.png" alt="Capture Gestion Étudiants" class="project-image">
+              <div class="project-body">
+                <span class="project-status status-completed" data-status="completed">Terminé</span>
+                <h3 class="project-title">Gestion Étudiants</h3>
+                <p class="project-description">
+                  Application web de gestion académique avec opérations CRUD, tableaux de données et organisation des dossiers étudiants.
+                </p>
+                <p class="project-role">
+                  <strong>Mon rôle :</strong> Développement de la logique CRUD, base de données, validation et interface d’administration.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">PHP</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">JavaScript</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/marcellin599/gestion_etudiant" target="_blank" class="project-btn primary">
+                    <i class="fab fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 5 -->
+            <article class="project-card">
+              <img src="assets/screens/site3d.png" alt="Capture Mon Site 3D" class="project-image">
+              <div class="project-body">
+                <span class="project-status status-progress" data-status="progress">En cours</span>
+                <h3 class="project-title">Mon Site 3D — Portfolio Interactif</h3>
+                <p class="project-description">
+                  Expérience web immersive avec environnement 3D, animations et navigation visuelle avancée.
+                </p>
+                <p class="project-role">
+                  <strong>Mon rôle :</strong> Conception front-end, intégration 3D, expérimentation UX et animations interactives.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">Three.js</span>
+                  <span class="tech-tag">JavaScript</span>
+                  <span class="tech-tag">WebGL</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/marcellin599" target="_blank" class="project-btn primary">
+                    <i class="fab fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- 6 -->
+            <article class="project-card">
+              <img src="assets/screens/mini-ia.png" alt="Capture Mini IA & QR Code Python" class="project-image">
+              <div class="project-body">
+                <span class="project-status status-progress" data-status="progress">En cours</span>
+                <h3 class="project-title">Mini IA & QR Code Python</h3>
+                <p class="project-description">
+                  Expérimentations en Python autour d’outils intelligents, traitement visuel et génération d’utilitaires.
+                </p>
+                <p class="project-role">
+                  <strong>Mon rôle :</strong> Scripts Python, logique d’automatisation, génération QR et tests de fonctionnalités IA.
+                </p>
+                <div class="project-tech">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">OpenCV</span>
+                  <span class="tech-tag">Automation</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/marcellin599" target="_blank" class="project-btn primary">
+                    <i class="fab fa-github"></i> GitHub
+                  </a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section">
+          <div class="section-title">
+            <div class="pill">
+              <i class="fas fa-graduation-cap"></i>
+              <span id="eduTitle">FORMATIONS</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <ul class="clean-list">
+              <li>
+                <strong id="edu1Title">Licence en Informatique (en cours)</strong> — Collège de Paris Supérieur, Lomé • 2023–2026
+              </li>
+              <li>
+                <strong id="edu2Title">Certification d’anglais (Proficiency - Niveau C2)</strong> — Language World and Computer College, Accra • 2022–2023
+              </li>
+              <li>
+                <strong id="edu3Title">Baccalauréat</strong> — C. S. Anne & Albert, Lomé • 2021–2022
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- CTA -->
+        <section  class="section">
+          <div class="section-title">
+            <div class="pill">
+              <i class="fas fa-briefcase"></i>
+              <span id="internshipTitle">DISPONIBLE POUR STAGE</span>
+            </div>
+          </div>
+
+          <div class="card cta">
+            <h3 id="ctaTitle">Je recherche un stage en développement web / full stack / DataAnalist / DataScientist</h3>
+            <p id="ctaText">
+              Avec plus de 20 projets académiques et personnels réalisés en PHP, Java, JavaScript, Python et bases de données, Je suis prêt à intervenir sur des projets web réels : développement de fonctionnalités, 
+              création d’APIs, amélioration d’interfaces ou correction de bugs.
+
+              Autonome, rapide et orienté résultats, je peux contribuer efficacement dès le début du stage.
+            </p>
+
+            <p class="cta-contact">
+              <strong id="contactLabel">Contact :</strong>
+              <a href="mailto:makolly4@gmail.com">makolly4@gmail.com</a>
+              — +228 92 86 14 37 / +228 98 05 37 24
+            </p>
+
+            <div class="hero-actions" style="margin-top: 16px;">
+              <a href="assets/cv.pdf" download class="btn btn-primary">
+                <i class="fas fa-download"></i>
+                <span id="downloadCvBottomText">Télécharger mon CV</span>
+              </a>
+              <a href="https://www.linkedin.com/in/marcellin-akolly-28a604244" target="_blank" class="btn btn-outline" style="color: var(--accent-dark); border-color: rgba(107, 187, 231, 0.35);">
+                <i class="fab fa-linkedin"></i>
+                <span id="linkedinText">Voir LinkedIn</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div id="contact" class="card">
+          <h4 id="contactTitle">COORDONNÉES</h4>
+
+          <div class="contact-line">
+            <i class="fas fa-user"></i>
+            <span id="nameSide">Marcellin Akolly</span>
+          </div>
+
+          <div class="contact-line">
+            <i class="fas fa-location-dot"></i>
+            <span id="loc">Lomé — Togo</span>
+          </div>
+
+          <div class="contact-line">
+            <i class="fas fa-envelope"></i>
+            <a href="mailto:makolly4@gmail.com">makolly4@gmail.com</a>
+          </div>
+
+          <div class="contact-line">
+            <i class="fas fa-phone"></i>
+            <span>+228 92 86 14 37</span>
+          </div>
+
+          <div class="contact-line">
+            <i class="fas fa-phone"></i>
+            <span>+228 98 05 37 24</span>
+          </div>
+
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/marcellin-akolly-28a604244" target="_blank" class="social-link">
+              <i class="fab fa-linkedin"></i>
+              <span>LinkedIn</span>
+            </a>
+
+            <a href="https://github.com/marcellin599" target="_blank" class="social-link">
+              <i class="fab fa-github"></i>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <div id="skills" class="card">
+          <h4 id="skillsTitle">STACK TECHNIQUE</h4>
+          <div class="skill-list">
+            <span class="skill">PHP</span>
+            <span class="skill">Java</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">HTML/CSS</span>
+            <span class="skill">MySQL</span>
+            <span class="skill">PostgreSQL</span>
+            <span class="skill">Spring Boot</span>
+            <span class="skill">REST API</span>
+            <span class="skill">Git/GitHub</span>
+            <span class="skill">Python</span>
+            <span class="skill">C#</span>
+            <span class="skill">Three.js</span>
+            <span class="skill">Bootstrap</span>
+            <span class="skill">Docker</span>
+            <span class="skill">WAMP</span>
+          </div>
+          <p class="mini-note" id="skillsNote">
+            Technologies utilisées dans mes projets académiques et personnels.
+          </p>
+        </div>
+
+        <div class="card">
+          <h4 id="langTitle">LANGUES</h4>
+          <div class="contact-line">
+            <i class="fas fa-language"></i>
+            <span>🇫🇷 Français — Courant</span>
+          </div>
+          <div class="contact-line">
+            <i class="fas fa-language"></i>
+            <span>🇬🇧 Anglais — Courant (C2)</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h4 id="categoriesTitle">DOMAINES DE PROJETS</h4>
+          <ul class="clean-list">
+            <li>E-commerce & boutiques en ligne</li>
+            <li>Applications de gestion & CRUD</li>
+            <li>Interfaces web dynamiques</li>
+            <li>APIs & logique back-end</li>
+            <li>Expérimentations Python & automatisation</li>
+            <li>Expériences interactives & 3D</li>
+          </ul>
+        </div>
+
+        <div class="card download-box">
+          <a href="assets/cv.pdf" download class="btn btn-primary">
+            <i class="fas fa-download"></i>
+            <span id="downloadCvSidebarText">Télécharger le CV</span>
+          </a>
+          <p class="mini-note" id="sidebarNote">
+            20+ projets • Étudiant Full Stack • Disponible pour stage
+          </p>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Portfolio Développeur Full Stack — <span id="footerText">Marcellin Akolly • Disponible pour stage et collaborations</span>
+    </div>
+  </footer>
+
+  
+</body>
+
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: true, // animation une seule fois  // a ajouter apres data-aos="fade-up"
+  });
+</script>
+<script>
+    const translations = {
+      fr: {
+        name: "MARCELLIN AKOLLY",
+        heroSubtitle: "Étudiant Développeur Full Stack — Disponible pour stage",
+        heroTagline: "Je construis des applications web concrètes : e-commerce, systèmes de gestion, APIs, interfaces modernes et expériences interactives.",
+        projectsCount: "Projets réalisés",
+        techCount: "Technologies",
+        yearsCount: "Années d'études",
+        heroBoxTitle: "Je recherche un stage en développement",
+        heroBoxText: "Disponible pour un stage de 3 à 6 mois en développement web / full stack. Motivé, autonome et prêt à contribuer rapidement à des projets réels.",
+        downloadCvTopText: "Télécharger mon CV",
+        githubTopText: "Voir GitHub",
+        aboutTitle: "À PROPOS",
+        aboutText: "Étudiant en 3e année d’informatique, je conçois des applications web concrètes orientées utilisateurs : e-commerce, gestion académique, systèmes CRUD, APIs et interfaces interactives. J’ai réalisé plus de 20 projets académiques et personnels en PHP, Java, JavaScript et Python, et je recherche un stage pour contribuer rapidement à des projets réels.",
+        projectsTitle: "PROJETS SÉLECTIONNÉS",
+        eduTitle: "FORMATIONS",
+        edu1Title: "Licence en Informatique (en cours)",
+        edu2Title: "Certification d’anglais (Proficiency - Niveau C2)",
+        edu3Title: "Baccalauréat",
+        internshipTitle: "DISPONIBLE POUR STAGE",
+        ctaTitle: "Je recherche un stage en développement web / full stack",
+        ctaText: "Avec plus de 20 projets académiques et personnels réalisés en PHP, Java, JavaScript, Python et bases de données, je suis prêt à rejoindre une équipe pour contribuer à des projets concrets, apprendre vite et apporter une vraie valeur dès les premières semaines.",
+        contactLabel: "Contact :",
+        downloadCvBottomText: "Télécharger mon CV",
+        linkedinText: "Voir LinkedIn",
+        contactTitle: "COORDONNÉES",
+        nameSide: "Marcellin Akolly",
+        loc: "Lomé — Togo",
+        skillsTitle: "STACK TECHNIQUE",
+        skillsNote: "Technologies utilisées dans mes projets académiques et personnels.",
+        langTitle: "LANGUES",
+        categoriesTitle: "DOMAINES DE PROJETS",
+        downloadCvSidebarText: "Télécharger le CV",
+        sidebarNote: "20+ projets • Étudiant Full Stack • Disponible pour stage",
+        footerText: "Portfolio Développeur Full Stack • Disponible pour stage et collaborations",
+        completed: "Terminé",
+        progress: "En cours"
+      },
+
+      en: {
+        name: "MARCELLIN AKOLLY",
+        heroSubtitle: "Full Stack Developer Student — Available for Internship",
+        heroTagline: "I build practical web applications: e-commerce, management systems, APIs, modern interfaces and interactive experiences.",
+        projectsCount: "Projects completed",
+        techCount: "Technologies",
+        yearsCount: "Years of study",
+        heroBoxTitle: "I am looking for a development internship",
+        heroBoxText: "Available for a 3 to 6 month internship in web / full stack development. Motivated, autonomous and ready to contribute quickly to real projects.",
+        downloadCvTopText: "Download my CV",
+        githubTopText: "View GitHub",
+        aboutTitle: "ABOUT ME",
+        aboutText: "3rd year computer science student, I build practical user-oriented web applications: e-commerce, academic management systems, CRUD systems, APIs and interactive interfaces. I have completed over 20 academic and personal projects in PHP, Java, JavaScript and Python, and I am looking for an internship to quickly contribute to real-world projects.",
+        projectsTitle: "SELECTED PROJECTS",
+        eduTitle: "EDUCATION",
+        edu1Title: "Bachelor's Degree in Computer Science (ongoing)",
+        edu2Title: "English Certification (Proficiency - C2 Level)",
+        edu3Title: "High School Diploma",
+        internshipTitle: "AVAILABLE FOR INTERNSHIP",
+        ctaTitle: "I am looking for a web / full stack development internship",
+        ctaText: "With more than 20 academic and personal projects completed in PHP, Java, JavaScript, Python and databases, I am ready to join a team, contribute to practical projects, learn fast and bring real value from the first weeks.",
+        contactLabel: "Contact:",
+        downloadCvBottomText: "Download my CV",
+        linkedinText: "View LinkedIn",
+        contactTitle: "CONTACT INFO",
+        nameSide: "Marcellin Akolly",
+        loc: "Lomé — Togo",
+        skillsTitle: "TECH STACK",
+        skillsNote: "Technologies used in my academic and personal projects.",
+        langTitle: "LANGUAGES",
+        categoriesTitle: "PROJECT AREAS",
+        downloadCvSidebarText: "Download CV",
+        sidebarNote: "20+ projects • Full Stack Student • Available for internship",
+        footerText: "Full Stack Developer Portfolio • Available for internships and collaborations",
+        completed: "Completed",
+        progress: "In progress"
+      }
+    };
+
+    let currentLang = "fr";
+
+    function setLanguage(lang) {
+      currentLang = lang;
+      const t = translations[lang];
+
+      Object.keys(t).forEach(key => {
+        const el = document.getElementById(key);
+        if (el) {
+          el.textContent = t[key];
+        }
+      });
+
+      // Update project status pills
+      document.querySelectorAll("[data-status='completed']").forEach(el => {
+        el.textContent = t.completed;
+      });
+
+      document.querySelectorAll("[data-status='progress']").forEach(el => {
+        el.textContent = t.progress;
+      });
+
+      // Toggle button label
+      document.getElementById("langBtn").textContent = lang === "fr" ? "English" : "Français";
+
+      // Update page lang
+      document.documentElement.lang = lang;
+    }
+
+    document.getElementById("langBtn").addEventListener("click", () => {
+      setLanguage(currentLang === "fr" ? "en" : "fr");
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+    setLanguage("fr");
+  </script>
+</html>
